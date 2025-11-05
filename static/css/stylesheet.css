@@ -1,0 +1,7 @@
+/* Loud for the pre-Bootstrap screenshot */
+html, body { height: 100%; }
+body {
+  background: #e6f2ff;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+main { max-width: 900px; margin: 2rem auto; padding: 1rem; }
